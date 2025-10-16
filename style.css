@@ -1,0 +1,62 @@
+body{
+    background: linear-gradient(to top,
+    rgb(39, 151, 226));
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 28px;
+    font-style: normal;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+a{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-variant: small-caps;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    margin-right: 16px;
+}
+
+a:hover{
+    background-color: rgb(253, 253, 253);
+    padding: 4px 8px;
+    color: rgb(0, 0, 0);
+    border-radius: 8px;
+}
+
+.map iframe{
+    width: 300px;
+    height: 300px;
+    border: solid 1px rgb(0, 0, 0);
+    border-radius: 8px;
+}
+
+img{
+    width: 300px;
+    height: 300px;
+    border-radius: 8px;
+}
+
+footer{
+    font-size: 12px;
+}
+
+.video iframe{
+    width: 300px;
+    height: 300px;
+    border: solid 1px rgb(0, 0, 0);
+    border-radius: 8px;
+}
+
+.foto1 img{
+    width: 500px;
+    height: 300px;
+    border: solid 1px white;
+    border-radius: 8px;
+}
+
+.foto2 img{
+    width: 300px;
+    height: 300px;
+    border: solid 1px white;
+    border-radius: 8px;
+}
